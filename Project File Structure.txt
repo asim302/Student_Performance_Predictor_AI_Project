@@ -1,0 +1,7 @@
+student-performance-predictor/
+├── data/            # dataset (UCI wali csv)
+├── notebooks/       # Jupyter notebooks (EDA, training)
+├── src/             # helper python files
+├── app/             # final application code
+├── requirements.txt # libraries ki list
+└── README.md        # project ka description
